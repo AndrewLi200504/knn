@@ -1,5 +1,5 @@
 *.exe
 *.o
 *.out
-/read.dSYM
+/debug.dSYM
 *.txt
